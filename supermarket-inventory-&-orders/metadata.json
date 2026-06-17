@@ -1,0 +1,6 @@
+{
+  "name": "Supermarket Inventory & Orders",
+  "description": "A supermarket manager and customer shop portal to track inventory levels, receive automatic low-stock alerts, and manage incoming orders efficiently.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
